@@ -1,0 +1,2 @@
+FROM ghcr.io/open-webui/open-webui:main
+COPY build/ /app/build/
